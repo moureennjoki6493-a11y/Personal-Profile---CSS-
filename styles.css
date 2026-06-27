@@ -1,0 +1,24 @@
+body{
+    background-color: burlywood;
+}
+h1{
+    font-size: 300%; font-family: Arial, Helvetica, sans-serif; text-align: center; font-display: fallback; color:darkgoldenrod
+}
+p{
+    font-size: small; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; color: brown;
+}
+h2{
+    font: size 50px;%; color: darkgoldenrod; text-align: left;
+}
+ul{
+    color: brown; list-style-type: disc;
+}
+#HeadingTwo{
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#ListOne{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; list-style-type: circle;
+}
+img{
+    position-area: inherit;
+}
